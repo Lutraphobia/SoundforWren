@@ -520,9 +520,3 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
-async with stdio_server() as (read, write):
-        await app.run(read, write, app.create_initialization_options())
-
-
-if __name__ == "__main__":
-    asyncio.run(main())
